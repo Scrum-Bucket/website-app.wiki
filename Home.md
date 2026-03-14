@@ -1,7 +1,7 @@
 # Design and Mockups
 
 ## UI Mockup
-[View the UI Mockup](PASTE_YOUR_FIGMA_LINK_HERE)
+[View the UI Mockup](https://www.figma.com/proto/QyYH29aUzALFBL6E0xS9fH/Scrum-Bucket?node-id=48-203&t=FhNzlNqs43XwrOUr-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=48%3A203)
 
 ## Class Diagram
 [View the Class Diagram](PASTE_YOUR_CLASS_DIAGRAM_LINK_HERE)
