@@ -10,4 +10,4 @@
 [View the Product Spec](https://docs.google.com/document/d/1mHLF9VbAohl15Izfi-5ZskFS4eX-vD1d_WkiqiE46fQ/edit?usp=sharing)
 
 ## Website Demonstration
-[View the Website Demonstration]( PASTE VIDEO LINK HERE )
+[View the Website Demo]( PASTE VIDEO LINK HERE )
